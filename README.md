@@ -1,4 +1,4 @@
-# Interpretable Machine Learning Models for the Prediction of Cognitive Impairment in Multiple Sclerosis using Fractional Anisotropy
+# U-Fiber Fractional Anisotropy for Identifying AVLT-Defined Cognitive Impairment in Relapsing-Remitting Multiple Sclerosis: A Pilot Machine Learning Study Using Nested Cross-Validation  
 
 This repository contains the code and benchmarking workflow developed to identify cognitive impairment in Relapsing-Remitting Multiple Sclerosis (RRMS) using diffusion MRI-derived fractional anisotropy (FA) biomarkers from subcortical U-fiber white matter.
 
